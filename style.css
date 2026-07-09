@@ -1101,3 +1101,15 @@ body.light .modal-content{
     color: #0ffc3e;
     font-family: cursive;
 }
+
+/*  tagline responsive*/
+@media (max-width:480px) {
+    .logotxt {
+        font-size: 2rem;
+    }
+    .tagline {
+        font-size: 1rem;
+        margin-left: 0;
+        
+    }
+}
